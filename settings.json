@@ -1,0 +1,50 @@
+{
+    "workbench.sideBar.location": "right",
+    "cmake.pinnedCommands": [
+        "workbench.action.tasks.configureTaskRunner",
+        "workbench.action.tasks.runTask"
+    ], // Sets the number of spaces for each indentation level
+    "editor.insertSpaces": true,      // Ensures spaces are used instead of tabs
+    "editor.detectIndentation": false,
+    "explorer.confirmDragAndDrop": false,
+    "[jsonc]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    //"workbench.activityBar.location": "hidden",
+    "editor.minimap.enabled": false,
+
+    "editor.copyWithSyntaxHighlighting": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.emptySelectionClipboard": false,
+    "workbench.editor.enablePreview": false,
+    "window.newWindowDimensions": "inherit",
+    "files.trimTrailingWhitespace": true,
+    "diffEditor.renderSideBySide": false,
+    "editor.snippetSuggestions": "top",
+    "window.nativeFullScreen": true,
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    //"workbench.editor.showTabs": "single",
+    "editor.lineNumbers": "relative",
+    "editor.guides.indentation": false,
+      "editor.tabSize": 4,
+    "[javascript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[vue]": {
+      "editor.defaultFormatter": "Vue.volar"
+    },
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "chat.viewSessions.orientation": "stacked",
+    "[python]": {
+      "diffEditor.ignoreTrimWhitespace": false,
+      "editor.defaultColorDecorators": "never",
+      "editor.formatOnType": true,
+      "editor.wordBasedSuggestions": "off"
+    },
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "debug.breakpointsView.presentation": "tree",
+    "lean4.alwaysAskBeforeInstallingLeanVersions": true,
+    "workbench.colorTheme": "GitHub Dark Default"
+}
