@@ -1,10 +1,6 @@
 // Place your key bindings in this file to override the defaults
 [
   {
-    "key": "ctrl+d",
-    "command": "workbench.action.terminal.toggleTerminal"
-  },
-  {
     "key": "ctrl+f",
     "command": "workbench.action.terminal.toggleTerminal"
   },
@@ -24,6 +20,27 @@
   {
     "command": "workbench.action.navigateDown",
     "key": "ctrl-j"
+  },
+  // NAVIGATING AROUND TERMINAL PANELS
+  {
+    "key": "shift+j",
+    "command": "workbench.action.terminal.focusNext",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "shift+k",
+    "command": "workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "shift+l",
+    "command": "workbench.action.terminal.focusNext",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "shift+h",
+    "command": "workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus"
   },
   //SHOW CURRENT BUFFERS
   {

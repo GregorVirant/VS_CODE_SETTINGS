@@ -27,14 +27,14 @@
     //"workbench.editor.showTabs": "single",
     "editor.lineNumbers": "relative",
     "editor.guides.indentation": false,
-      "editor.tabSize": 4,
+      "editor.tabSize": 2,
     "[javascript]": {
       "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
     "[vue]": {
       "editor.defaultFormatter": "Vue.volar"
     },
-    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.secondarySideBar.defaultVisibility": "visible",
     "github.copilot.nextEditSuggestions.enabled": true,
     "chat.viewSessions.orientation": "stacked",
     "[python]": {
@@ -46,5 +46,5 @@
     "terminal.integrated.defaultProfile.windows": "Command Prompt",
     "debug.breakpointsView.presentation": "tree",
     "lean4.alwaysAskBeforeInstallingLeanVersions": true,
-    "workbench.colorTheme": "GitHub Dark Default"
+    "workbench.colorTheme": "GitHub Dark Colorblind (Beta)"
 }
